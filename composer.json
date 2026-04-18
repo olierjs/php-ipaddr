@@ -3,7 +3,7 @@
     "description": "ipaddr",
     "type": "library",
     "require-dev": {
-        "phpunit/phpunit": "6.5"
+        "phpunit/phpunit": "12.5.22"
     },
     "license": "MIT",
     "authors": [
